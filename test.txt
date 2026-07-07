@@ -1,0 +1,222 @@
+import { ArrowRight } from "lucide-react";
+import { profile } from "../data";
+export default function Hero() {
+  return (
+    <section className="relative min-h-screen overflow-hidden bg-[#090d18]">
+      {/* Background */}
+      <img
+        src="/mobina.png"
+        alt=""
+        className="
+          absolute
+          right-[0%]
+          top-1/2
+          -translate-y-1/2
+
+          h-[95vh]
+          w-auto
+
+          opacity-30
+
+          pointer-events-none
+          select-none
+
+          [filter:drop-shadow(0_0_0px_#4f6fff)]
+        "
+      />
+
+      {/* Gradient */}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#090d18] via-[#090d18f2] to-transparent" />
+
+      {/* Glow */}
+      <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full bg-blue-500/10 blur-[180px]" />
+
+      {/* Content */}
+      <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl items-center justify-between px-8">
+        {/* LEFT */}
+
+        <div className="max-w-xl">
+          <p className="mb-4 text-blue-400 font-semibold tracking-widest uppercase">
+            Front-End Developer
+          </p>
+
+          <h1 className="text-7xl font-black leading-none">
+            <span className="block text-white">{profile.name}</span>
+
+            {/* <span className="block text-white">Alimohammadi</span> */}
+          </h1>
+
+          <p className="mt-8 text-lg leading-8 text-gray-300">
+            I build modern web applications with React, Next.js and TypeScript,
+            focusing on clean UI, performance and delightful user experiences.
+          </p>
+
+          <div className="mt-10 flex gap-5">
+            <button
+              className="
+              rounded-xl
+              bg-blue-500
+              px-6
+              py-3
+              font-semibold
+              text-white
+              transition
+              hover:scale-105
+              hover:bg-blue-400
+            "
+            >
+              View Projects
+            </button>
+
+            <button
+              className="
+              rounded-xl
+              border
+              border-white/20
+              px-6
+              py-3
+              text-white
+              transition
+              hover:bg-white/5
+            "
+            >
+              Contact
+            </button>
+          </div>
+        </div>
+
+        {/* RIGHT */}
+
+        {/* <div className="relative">
+          <div
+            className="
+            rounded-3xl
+            border
+            border-white/10
+            bg-white/5
+            backdrop-blur-xl
+
+            p-8
+
+            shadow-[0_20px_80px_rgba(79,111,255,.25)]
+
+            w-[430px]
+          "
+          >
+            <div className="mb-5 flex gap-2">
+              <span className="h-3 w-3 rounded-full bg-blue-400" />
+
+              <span className="h-3 w-3 rounded-full bg-white/20" />
+
+              <span className="h-3 w-3 rounded-full bg-white/20" />
+            </div>
+
+            <pre className="font-mono text-sm leading-8">
+              {`const dev = {
+  name: "Mobina Alimohammadi",
+  role: "Front-End Developer",
+  available: true,
+  stack: [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "TailwindCSS"
+  ],
+  passion:
+    "Clean UI & Meaningful Code"
+}`}
+            </pre>
+          </div>
+        </div> */}
+      </div>
+    </section>
+  );
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//Card part
+
+
+
+
+<div className="absolute bottom-0 left-0 right-0 bg-ink dark:bg-ink/80 text-paper dark:text-ink rounded-lg p-5 font-mono text-sm shadow-sm">
+          <div className="flex gap-1.5 mb-4">
+            <span className="w-2.5 h-2.5 rounded-full bg-accentCode/70" />
+            <span className="w-2.5 h-2.5 rounded-full bg-paper/30" />
+            <span className="w-2.5 h-2.5 rounded-full bg-paper/30" />
+          </div>
+          <p>
+            <span className="text-accentCode dark:text-accent">
+              const dev ={" "}
+            </span>
+            <span className="text-lightPurple">{"{"}</span>
+          </p>
+          <p className="pl-4 text-accentCode/90">
+            name: <span className="text-blue">"{profile.name}"</span>,
+          </p>
+          <p className="pl-4 text-accentCode/90">
+            role: <span className="text-lightGreen">"{profile.role}"</span>,
+          </p>
+          <p className="pl-4 text-accentCode/90">
+            available: <span className=" text-green">true</span>,
+          </p>
+          <p className="pl-4 text-accentCode/90">
+            skills:{" "}
+            <span className="text-gradient-r from-blue to-accent">
+              ["React", "Next.js", "TypeScript"]
+            </span>
+            ,
+          </p>
+          <p className="pl-4 text-accentCode">
+            passion:{" "}
+            <span className="text-accentCode dark:text-accent">
+              "Clean UI & Meaningful Code"
+            </span>
+          </p>
+          <p className="text-lightPurple">{"}"}</p>
+        </div>
+
+
+
+        //Name part
+
+        <div>
+        {/* <p className="font-mono text-sm text-accent mb-4">// hello</p> */}
+        <h1 className="font-display text-4xl font-bold md:text-6xl leading-tight tracking-tight bg-gradient-to-r from-blue to-accent bg-clip-text text-transparent">
+          {profile.name}
+        </h1>
+        <p className=" font-mono text-base flex items-center gap-2 text-slate dark:text-paper mt-3">
+          {profile.role}{" "}
+          <span className="w-1 h-1 rounded-full font-bold text-xl bg-accent"></span>{" "}
+          {profile.location}
+        </p>
+        <p className="font-body text-lg text-ink/70 dark:text-paper/70 mt-6 max-w-md leading-relaxed">
+          {profile.tagline}
+        </p>
+        <div className="flex gap-4 mt-8">
+          <a
+            href="#projects"
+            className="font-mono text-sm border border-ink dark:border-paper dark:text-paper px-5 py-2.5 rounded hover:bg-ink dark:hover:bg-paper hover:text-paper dark:hover:text-ink transition-colors"
+          >
+            View projects
+          </a>
+          <a
+            href="#contact"
+            className="font-mono text-sm border bg-accent border-accent dark:hover:border-paper text-ink dark:text-paper px-5 py-2.5 rounded hover:bg-paper dark:hover:bg-paper hover:text-accent dark:hover:text-accent transition-colors"
+          >
+            Get in touch
+          </a>
+        </div>
+      </div>
