@@ -2,11 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { profile } from "../data";
 export default function Hero() {
   return (
-    <section
-      className="max-w-6xl mx-auto px-6 md:px-20
-  lg:px-20
-  xl:px-6 py-10 lg:py-20 border-t border-paper/30 transition-all duration-700"
-    >
+    <section className="pt-16 relative overflow-hidden bg-ink">
       {/* Background */}
       <div className="absolute right-24 top-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-blue/10 blur-[160px]" />
       <div className="absolute right-10 top-1/2 -translate-y-1/2 w-[650px] h-[650px] rounded-full bg-blue/10 blur-[170px]" />
@@ -17,26 +13,7 @@ export default function Hero() {
       {/* Glow */}
       <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full bg-blue-500/10 blur-[180px]" />
       {/* Content */}
-      <div
-        className=" relative
-    z-10
-    mx-auto
-    flex
-    max-w-5xl
-    lg:max-w-7xl
-    items-center
-    lg:items-center
-    justify-center
-    lg:justify-between
-    p-6
-    my-20
-    md:my-20
-    lg:mt-32
-    xl:px-0
-    pt-16
-    lg:pt-0
-    lg:pb-0"
-      >
+      <div className="relative z-10 mx-auto flex max-w-5xl lg:max-w-7xl items-center justify-center lg:justify-between px-6 my-32 md:px-20 lg:px-20 xl:px-20">
         {/* LEFT */}
 
         <div className="lg:max-w-lg max-w-xl">
@@ -47,7 +24,7 @@ export default function Hero() {
             <p className=" font-mono text-sm sm:text-base lg:text-lg flex items-center gap-2 text-slate dark:text-paper mt-3">
               {profile.role}
             </p>
-            <p className="font-body text-sm sm:text-base lg:text-lg text-ink/70 dark:text-paper/70 mt-6 max-w-xl leading-7">
+            <p className="font-body text-sm sm:text-base lg:text-lg text-ink/70 dark:text-paper/70 mt-6 lg:max-w-md xl:max-w-xl leading-7">
               {profile.tagline}
             </p>
 
