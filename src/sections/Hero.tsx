@@ -29,7 +29,7 @@ export default function Hero() {
     justify-center
     lg:justify-between
     p-6
-    mt-6
+    my-20
     md:my-20
     lg:mt-32
     xl:px-0
