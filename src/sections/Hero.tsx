@@ -13,7 +13,7 @@ export default function Hero() {
       {/* Glow */}
       <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full bg-blue-500/10 blur-[180px]" />
       {/* Content */}
-      <div className="relative z-10 mx-auto flex max-w-5xl lg:max-w-7xl items-center justify-center lg:justify-between px-6 my-32 md:px-20 lg:px-20 xl:px-20">
+      <div className="relative z-10 mx-auto flex max-w-5xl xl:max-w-7xl items-center justify-center lg:justify-between px-6 my-32 md:px-0 lg:px-20 xl:px-20">
         {/* LEFT */}
 
         <div className="lg:max-w-lg max-w-xl">
