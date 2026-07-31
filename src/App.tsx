@@ -5,8 +5,14 @@ import Skills from "./sections/Skills.js";
 import Projects from "./sections/Projects.js";
 import Blog from "./sections/Blog.js";
 import Contact from "./sections/Contact.js";
+import { useEffect } from "react";
 
 function App() {
+  useEffect(() => {
+    fetch("/test-data.json")
+      .then((res) => res.json())
+      .then((data) => console.log(data));
+  }, []);
   return (
     <div className="font-body text-ink">
       <Nav />
